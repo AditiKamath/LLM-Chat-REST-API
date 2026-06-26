@@ -33,3 +33,6 @@ ChatResponse          ← serialized back as JSON
 
 Author
 Aditi Kamath — Backend Engineer
+
+Basic curl command to test in terminal : curl -X POST http://localhost:8080/api/chat   -H "Content-Type: application/json"   -d '{"message": "Explain RAG in short to me like I am a novice"}'
+
